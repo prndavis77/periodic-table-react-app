@@ -1,0 +1,28 @@
+.score-tracker {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2rem;
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 3rem; /* Reserves vertical space */
+  transition: opacity 0.3s ease-in-out;
+}
+
+.score-box,
+.time-box {
+  margin-top: 20px;
+  background-color: #f2f2f2;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.label {
+  margin-right: 0.4rem;
+  color: #333;
+}
+
+.value {
+  color: #0077cc;
+}

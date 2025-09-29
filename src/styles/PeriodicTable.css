@@ -23,6 +23,7 @@ input#search {
 button {
   position: relative;
   top: 70px;
+  z-index: 1;
 }
 
 /* Grid layout for the periodic table */
@@ -32,6 +33,8 @@ button {
   grid-gap: 5px;
   margin-top: 5px;
   justify-content: center;
+  position: fixed;
+  top: 10%;
 }
 
 /* Styles for each element */

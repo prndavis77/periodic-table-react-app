@@ -1,8 +1,8 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 import Home from "./Home";
-import PeriodicTable from "./PeriodicTable";
-import "./App.css"; // Ensure your CSS styles are applied
+import PeriodicTable from "./PeriodicTable/PeriodicTable";
+import "./PeriodicTable/PeriodicTable"; // Ensure your CSS styles are applied
 
 function App() {
   return (
